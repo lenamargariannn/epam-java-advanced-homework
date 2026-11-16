@@ -1,0 +1,11 @@
+# PostgreSQL for the dev profile: docker compose up -d
+# If 5432 is taken: POSTGRES_PORT=55432 docker compose up -d, then run with DB_URL=jdbc:postgresql://localhost:55432/crud_dev
+services:
+  postgres:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: crud_dev
+      POSTGRES_USER: crud_dev
+      POSTGRES_PASSWORD: crud_dev
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"

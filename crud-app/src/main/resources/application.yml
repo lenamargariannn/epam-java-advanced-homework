@@ -1,0 +1,45 @@
+# Settings shared by every profile. Database settings live in application-{profile}.yml.
+spring:
+  application:
+    name: crud-app
+  profiles:
+    # used when spring.profiles.active is not set
+    default: local
+  jpa:
+    open-in-view: false
+    hibernate:
+      # Flyway owns the schema; Hibernate only checks that the entities match it
+      ddl-auto: validate
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+  mvc:
+    problemdetails:
+      enabled: true
+
+app:
+  jwt:
+    issuer: crud-app
+    ttl: 1h
+    secret: ${JWT_SECRET}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health, info, metrics, prometheus
+  endpoint:
+    health:
+      show-details: when-authorized
+      roles: ADMIN
+  info:
+    env:
+      enabled: true
+  metrics:
+    tags:
+      application: ${spring.application.name}
+
+info:
+  app:
+    name: ${spring.application.name}
+    profile: ${spring.profiles.active:local}

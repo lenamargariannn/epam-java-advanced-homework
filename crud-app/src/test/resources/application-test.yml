@@ -1,0 +1,12 @@
+# Profile used by the test suite: in-memory H2, recreated for each Spring context.
+spring:
+  datasource:
+    url: jdbc:h2:mem:crud-test;DB_CLOSE_DELAY=-1
+    username: sa
+    password: ""
+  flyway:
+    locations: classpath:db/migration, classpath:db/seed
+
+app:
+  jwt:
+    secret: test-only-jwt-secret-0123456789abcdefghij

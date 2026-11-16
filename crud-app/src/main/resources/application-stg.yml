@@ -1,0 +1,13 @@
+# Staging: PostgreSQL. Connection details and the JWT secret must come from the environment.
+# Demo users are not seeded; accounts have to be provisioned in app_user / app_user_role.
+spring:
+  datasource:
+    url: ${DB_URL}
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+    hikari:
+      maximum-pool-size: 10
+
+logging:
+  level:
+    com.example.crud: INFO

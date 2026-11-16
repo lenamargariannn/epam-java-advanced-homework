@@ -1,0 +1,20 @@
+# Shared dev environment: PostgreSQL. `docker compose up -d` in this project starts a matching database.
+spring:
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/crud_dev}
+    username: ${DB_USERNAME:crud_dev}
+    password: ${DB_PASSWORD:crud_dev}
+    hikari:
+      maximum-pool-size: 5
+  jpa:
+    show-sql: true
+  flyway:
+    locations: classpath:db/migration, classpath:db/seed
+
+app:
+  jwt:
+    secret: ${JWT_SECRET:dev-only-jwt-secret-change-me-0123456789}
+
+logging:
+  level:
+    com.example.crud: DEBUG

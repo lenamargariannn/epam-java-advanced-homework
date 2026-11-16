@@ -1,0 +1,16 @@
+# Local development: file-based H2, no external services needed.
+spring:
+  datasource:
+    url: jdbc:h2:file:./data/crud-local
+    username: sa
+    password: ""
+  flyway:
+    locations: classpath:db/migration, classpath:db/seed
+
+app:
+  jwt:
+    secret: local-only-jwt-secret-change-me-0123456789
+
+logging:
+  level:
+    com.example.crud: DEBUG
