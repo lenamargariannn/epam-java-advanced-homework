@@ -1,0 +1,17 @@
+target/
+.mvn/wrapper/maven-wrapper.jar
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### VS Code ###
+.vscode/
+
+### Python client ###
+python-client/.venv/
+python-client/ping_pb2.py
+python-client/ping_pb2_grpc.py
+__pycache__/

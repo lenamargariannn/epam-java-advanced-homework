@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+package ping.v1;
+
+option java_multiple_files = true;
+option java_package = "com.example.grpc.ping.v1";
+
+// The one contract shared by the Java server, the Java client and the Python client.
+service PingService {
+  rpc Ping(PingRequest) returns (PingResponse);
+}
+
+message PingRequest {
+  string message = 1;
+}
+
+message PingResponse {
+  string message = 1;
+}

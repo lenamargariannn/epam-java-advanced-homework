@@ -1,0 +1,9 @@
+{
+  "type": "record",
+  "name": "Greeting",
+  "namespace": "com.example.avrokafka",
+  "fields": [
+    {"name": "message", "type": "string"},
+    {"name": "language", "type": "string", "default": "en"}
+  ]
+}
