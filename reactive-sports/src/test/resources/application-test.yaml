@@ -1,0 +1,10 @@
+spring:
+  r2dbc:
+    # PostgreSQL mode with lowercase names, so that the quoted "sport" that Spring Data generates matches the table.
+    url: r2dbc:h2:mem:///sports;MODE=PostgreSQL;DATABASE_TO_LOWER=TRUE;DB_CLOSE_DELAY=-1
+    username: sa
+    password: ""
+
+sports:
+  etl:
+    enabled: false

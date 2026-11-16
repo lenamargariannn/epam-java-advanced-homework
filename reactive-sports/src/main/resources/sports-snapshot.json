@@ -1,0 +1,4730 @@
+{
+  "head" : {
+    "vars" : [ "name" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "\"Hundstoaranggeln\""
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "3v3 floorball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "9-man"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Accuracy landing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "AcroCap"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Aerial dance"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "AirBadminton"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Aki Kiti"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Akontion"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Ampe"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Aquaplaning sport"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Archery Tag"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Asian Games sports"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Australian rules football"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Autoball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "BASE jumping"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Badmini"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Badminton at the EuroGames"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Badminton bei den Gay Games"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Bahn golf"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Ballon au poing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Banger rally"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Bar billiards"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Bare-knuckle boxing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Baskin"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Basque pelota"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Beach Bocce"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Blind and low vision tennis"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Bload Bowl"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Bound Tennis"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Bubble bump football"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Buschball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "CP football"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Carpet Bowls"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Cartagenero bowls"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Chilean rodeo"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Chinese eight-ball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Chinese yo-yo"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Chow Gar"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Choy gar"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Chuck Norris System"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Chuiwan"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Commonwealth Games sports"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Competitive mahjong"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Cresta Run"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Cricko"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Cross-country flying"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Crosskart"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Czech handball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Dally Ribbon Roping"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Deaf Tennis"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Deaf climbers"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Dodder"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Dodds"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Donut hockey"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Enduro"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "English billiards"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Er Enish"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Escrima"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Extreme pogo"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Extreme sledding"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "FUNiño"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Fiddy"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Finch sport"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Finch sport in Flanders"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Five-pin bowling"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Flygility"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Formula Kite"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Formula One race weekend"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Forza"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Foxy boxing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Friesensport"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Frisian handball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Frisian-rules draughts"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Funny Tennis"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Fut Gar"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Futlama"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "GAA rounders"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Gaelic games"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Gaelic handball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Gigathlon"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Gizon proba"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Gulesh"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Gymkhana"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Gōjū-ryū"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Haidong Gumdo"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Han Moo Do"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Hang time"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Hardbat"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Hikuta"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Hockey5s"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Hoshin Moosool"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Hugg"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Hung Gar"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Hydroflight sports"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "IJscolf"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Indian rodeo"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Inline-Downhill"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Inuoumono"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Irish road bowling"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Isshin-ryū"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Istrav"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Japanese martial arts"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Japanese-style baseball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Jeu de mail"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Joutes languedociennes"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Jow-Ga Kung Fu"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Jugger"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Jūkendō"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "K-1"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "KICKtennis"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Kazakh wrestling"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Kholi"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Kiiking"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Kila"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Kin-Ball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Kissaki-kai"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Kite buggy"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Kite landboarding"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Kitō-ryū"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Klootschieten"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "KoKowa"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Kok-borou"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Koluchstyle"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Korbball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Krolf"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Kyokushin kaikan"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Laser-Run"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Lau Gar"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Linao"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Ludo"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "LudoSport"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Mesoamerican ballgame"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Modern Arnis"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Mok Gar"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Moose biathon"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Moose running"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Moraingy"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Mounted games"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Muay Thai"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Naginata"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Namur stilt jousting"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Nanbudō"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "National Hunt racing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Ne waza"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Newcomb ball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Njinga"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Nordic Blading"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Nordic combined"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Nordic rifle field shooting"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Nordic shooting with cross-country running"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Nouka Baich"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Novuss"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "PWC racing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Padbol"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Para alpine skiing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Para archery"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Para athletics"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Para biathlon"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Para canoe"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Para cross-country skiing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Para cycling"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Para equestrian"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Para ice hockey"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Para judo"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Para powerlifting"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Para snowboard"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Para swimming"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Para triathlon"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Para-gymnastics"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Paraduathlon"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Paragliding aerobatics"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Paralympic sport"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Partie Bonnard"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Piguaquan"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Ping-pong"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Pitton"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Polarsoccer"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Pole bending"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Power Snooker"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Prellball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Production car racing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Qatch"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Rakuminton"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Ranch sorting"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Rapid ball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Ricochet"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "River trekking"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Roliball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Rossall hockey"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Rugball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Ryukyuan horse racing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Rédeas"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "SIV (paragliding)"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "SUP race"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Sampyong"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Schleuderballwurf"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Schwingen"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Sega-joko"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Segovian pelota"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Self Caught Flight"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Sepak raga"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Shindenkai"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Shōtōkan-ryū"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Silat perisai"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Single-bamboo drifting"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Six-red snooker"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Skotthyll"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Slamball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Snadi"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Snookball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Sock wrestling"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Softball cricket"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Southeast Asian Games sports"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Spanish bar launch"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Speckbrett"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "SpoGomi"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Sport Chanbara"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Squash tennis"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Steer riding"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Street luge"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Street mtb"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Superstock"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Surf kayaking"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Swedish football"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Swimming pentathlon"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tae Bo"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tafheet"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Taidō"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Taistelupetankki"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tankendō"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tat'ees"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Ten-Red snooker"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tennikoit"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Teqvoly"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tescao"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tiohuggarrodd"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Town ball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Trialsín"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tricking"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Truck trial"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Turbo Tennis"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Unicurl"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Universiade sports"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Uzbek zhang sanati"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Vale tudo"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Volleyclub"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Wadō-ryū"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Waffenlauf"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Walking Rugby"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Wall Street Poker"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Welsh baseball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Welsh handball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Western riding"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "What? Where? When?"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Wheelball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Wheelchair dancesport"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Wild cow milking"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "World Games sports"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Wu Dao"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "X-kan"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Yongmudo"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Yoseikan Budo"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "acrobatic rock'n'roll"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "acrobatics"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "adaptive wrestling"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "aerial sport"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "aeronautical pentathlon"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "aid climbing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "air hockey"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "airplane sport"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "airsoft"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "aizkolaritza"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "alindesis"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "alpine climbing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "alpine skiing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "amateur boxing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "amateur sumo"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "amateur wrestling"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "ancient pentathlon"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "animal racing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "animal sports"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "aquabike"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "aquabike racing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "aquathlon"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "aquatic hiking"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "archery"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "archery biathlon"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "arena football"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "arnis"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "art competition as Olympic sport"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "artistic roller skating"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "artistic skating"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "association football"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "athletics"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "auto racing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "autoslalom"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "autosolo"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "axe throwing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "badminton"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "badminton as Special Olympics sport"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "baguazhang"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "balkline and straight rail"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "ball game"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "ball throwing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "balle pelote"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "balloon jumping"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "ballooning"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "bandy"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "baranta"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "barrel racing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "basketball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "basque bowls"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "bataireacht"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "battle rap"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "beach ball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "beach basketball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "beach sambo"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "beach tennis"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "beach volleyball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "beachminton"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "belt wrestling"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "biathle"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "biathlon"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "big wall climbing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "biribol"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "blind soccer"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "board-shoe racing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "bobsleigh"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "bocce"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "boccia"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "bodybuilding"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "bossaball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "bouldering"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "boule lyonnaise"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "bowling"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "bowls"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "boxing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "breakdance"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "budō"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "bull riding"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "bungee jumping"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "calcio storico fiorentino"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "camel racing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "cammag"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "camogie"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "candlepin bowling"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "canne de combat"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "canoe polo"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "canoeing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "canter and gallop"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "canyoning"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "capoeira"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "casting"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "cat agility"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "cead"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "chess"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "classic pentathlon"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "classical dressage"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "cliff jumping"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "climbing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "college lacrosse"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "combat sambo"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "combat sport"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "competitive dance"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "competitive karuta"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "competitive swimming"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "composite rules shinty–hurling"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "cricket"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "croquet"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "cross-country skiing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "cross-country skiing in unbroken snow"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "crossminton"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "cuju"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "curling"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "cycle polo"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "cycle sport"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "cycle tour"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "cycling biatholon"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "dance"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "dancesport"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "darkminton"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "datchball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "deaf basketball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "deaf floorball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "deafcycling"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "deep-water soloing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "dinghy sailing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "dirt jumping"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "dirt track racing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "disc golf"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "diving (sport)"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "dodgeball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "dog racing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "doubles"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "dragon boat sport"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "drone racing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "duathlon"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "døds diving"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "e-Motorsports"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "egg-and-spoon race"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "eight-a-side football"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "eight-ball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "equestrian sport"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "equitation"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "erremonte"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "esports"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "exercise gymnastics"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "extreme skiing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "extreme sport"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "farmers golf"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "fell running"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "fencing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "field hockey"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "field shooting"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "field target"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "figure skating"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "fire-fighting sport"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "fistball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "fitness boxing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "five-a-side football"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "five-pin billiards"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "fives"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "flag football"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "floorball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "fly casting"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "flying disc sports"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "football"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "football tennis"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "footgolf"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "footgolf"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "footvolley"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "free solo climbing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "freeskiing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "freestyle"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "freestyle scootering"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "freestyle skiing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "frontenis"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "full contact karate"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "futsal"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "game-based sport"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "gateball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "gliding"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "glima"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "goalball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "golf"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "goriziana"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "grass skiing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "greyhound racing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "ground golf"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "gym"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "gymnastics"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "hand-pelota"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "hand-to-hand combat"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "handball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "handball sports"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "harri-jasotze"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "helicopter sport"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "high diving"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "history of chess"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "hockey"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "horseball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "hunting rifle shooting"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "hurling"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "iQFoil"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "ice baseball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "ice climbing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "ice hockey"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "ice polo"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "ice sailing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "ice skating"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "ice surfing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "icestock sport"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "idi probak"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "illegal sport"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "individual gundersen"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "individual pursuit"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "individual sport"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "indoor athletics"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "indoor cycling"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "indoor hockey"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "indoor rowing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "indoor soccer"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "indoor sport"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "inline skating"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "inline speed skating"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "international draughts"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "international fronton"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "international game"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "iron arm"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "jegichagi"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "jereed"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "jeu de paume"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "jeu provençal"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "jianzi"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "joko garbi"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "judo"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "juggling"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "jujutsu"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "juldarigi"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "jumping sport"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "kabaddi"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "kaisa"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "karate"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "kayaking"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "kegel"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "kendo"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "kick scooter racing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "kickboxing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "kirib"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "kite surfing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "kitefoiling"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "korfball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "kuningaspallo"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "kyūdō"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "lacrosse"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "land sailing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "launch with sling"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "league"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "lengőteke"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "life saving as a sport"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "longboarding"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "longue paume"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "low kick"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "luge"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "lumberjack sports"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "majorette-sport"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "mallakhamb"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "mallet golf"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "marathon running"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "martial arts"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "masters athletics"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "memory sport"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "men's sports"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "metallic silhouette shooting"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "military patrol"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "military pentathlon"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "military sports"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "minifootball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "minkey"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "mixed climbing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "mixed martial arts"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "modern jazz dance"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "modern pentathlon"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "motocross"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "motorcycle racing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "motorcycle sport"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "motorized air sports"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "motorkhana"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "motorsport"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "mountain bike trials"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "mountain running"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "mountain sport"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "mountain tourism"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "mountaineering"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "multi-pitch climbing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "multiple sports"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "mushing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "mutton busting"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "naval pentathlon"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "netball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "nine-ball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "off-road triathlon"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "off-roading"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "oil wrestling"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "orienteering"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "outdoor sports"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "pacu jawi"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "paddle ball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "paddle tennis"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "padel"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "paletta"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "palla"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "palla elastica"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "pallapugno"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "pallapugno leggera"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "pallina"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "pallone"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "pallonetto ligure"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "pankration"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "panna"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "pantalera"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "para Nordic skiing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "para association football"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "para badminton"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "para sailing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "para surfing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "para table tennis"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "para taekwondo"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "para volleyball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "paragliding"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "paragliding sport"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "parasailing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "parkour"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "pelota paleta"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "pencak silat"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "pentathlon"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "pesäpallo"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "peteca"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "phygital sport"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "physical sport"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "pickleball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "pickup truck racing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "pin billiards"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "pingpongo"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "pistol duelling"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "pitkäpallo"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "pole sports"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "polo"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "powerboating"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "powerlifting"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "pram race"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "precision flying"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "professional golf"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "professional gridiron football"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "professional wrestling"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "pétanque"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "quadball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "racket sport"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "racketlon"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "racquetball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "radiosport"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "raffa"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "rafting"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "rally raid"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "rallying"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "rapid surfing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "real tennis"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "recreational diving"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "reindeer racing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "relay race"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "ringette"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "rinkball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "river surfing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "riverboarding"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "robot combat"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "rock climbing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "rodeo"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "roller derby"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "roller hockey quad"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "rope jumping"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "roque"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "rounders"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "rowing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "rucking"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "rugby union"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "running discipline of track"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "sack race"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "sailing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "salamapallo"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "sambo"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "sandskiing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "savate"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "sawanobori"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "sayokan"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "sepak takraw"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "seven-a-side football"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "shooting Para sport"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "shooting sports"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "shuffleboard"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "sidestroke"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "silat"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "sim racing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "single-handed sailing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "sitting volleyball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "sjoelen"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "skateboarding"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "skater hockey"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "skeleton"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "ski jumping"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "ski kite-flying"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "ski orienteering"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "skiing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "skijoring"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "skydiving"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "skyrunning"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "sled dog racing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "snow tubing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "snow volleyball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "snowboarding"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "snowmobile racing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "snowmobile skipping"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "snowshoe biathlon"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "snowshoeing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "soft tennis"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "softball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "space diving"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "spaola"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "special hockey"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "speed skating"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "speed skiing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "speed-ball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "speedcabling"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "speedcubing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "sport climbing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "sport crossbow shooting"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "sport hunting"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "squash"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "ssireum"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "standing volleyball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "standup paddleboarding"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "stilt walking"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "strapless kitesurfing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "street football"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "street sports"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "street workout"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "summer biathlon"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "sumo"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "surf ski"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "surfing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "swamp football"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "swimrun"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "synchronized diving"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "synchronized swimming"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "sähly"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "table football"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "table hockey"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "table shuffleboard"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "table tennis"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "taekwondo"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "tamburello"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "tank biathlon"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "team chess"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "team roping"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "ten-pin bowling"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "tennis"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "teqball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "throwing sport"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "tobogganing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "tonsimin ball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "touch"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "tour skating"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "traditional climbing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "traditional rowing in Provence"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "traditional sport"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "trail orienteering"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "trainera rowing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "triathlon"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "truck racing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "tub racing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "tug of war"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "ulak"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "ultimate"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "underwater hockey"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "underwater rugby"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "uphill time trial"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "upstream surfing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "vert skateboarding"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "vitilla"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "volleyball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "wakeboarding"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "walking football"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "water baseball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "water basketball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "water jousting"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "water polo"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "water skiing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "water sport"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "weightlifting"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "wheelchair basketball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "wheelchair curling"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "wheelchair fencing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "wheelchair handball"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "wheelchair rugby"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "wheelchair rugby league"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "wheelchair slalom"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "wheelchair tennis"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "whippet racing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "whitewater canoeing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "whitewater kayaking"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "whitewater sports"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "wife carrying"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "wildwater canoeing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "windsurfing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "wing surfing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "winter duathlon"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "winter guard"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "winter pentathlon"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "winter triathlon"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "women's sumo"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "women's surfing"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "women's triathlon"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "woodchopping"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "working cow horse"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "wrestling"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "wushu"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "yacht racing"
+      }
+    } ]
+  }
+}

@@ -6,9 +6,11 @@
 | 1. Spring Boot | `crud-app/` | tasks 2, 3, 4, 5, 6, 7 |
 | 2. RPC protocols and data formats | `grpc-ping/` | gRPC part, see [grpc-ping/README.md](grpc-ping/README.md) |
 | 2. RPC protocols and data formats | `avro-kafka/` | Avro part, see [avro-kafka/README.md](avro-kafka/README.md) |
+| 3. Reactive programming | `reactive-sports/` | tasks 1, 2, 3, see [reactive-sports/README.md](reactive-sports/README.md) |
 
-Every project is a separate Maven build on Java 25 with its own Maven wrapper. The rest of this file describes
-module 1, where both projects were generated with Spring Initializr (Spring Boot 4.1.2).
+Every project is a separate build on Java 25 with its own wrapper: Maven for modules 1 and 2, Gradle for module 3,
+which the module 3 homework asks for. The rest of this file describes module 1, where both projects were generated
+with Spring Initializr (Spring Boot 4.1.2).
 
 ## Task 1: hello-world
 

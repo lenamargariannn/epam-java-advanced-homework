@@ -1,0 +1,24 @@
+spring:
+  application:
+    name: reactive-sports
+  r2dbc:
+    url: ${DB_URL:r2dbc:postgresql://localhost:5432/sports}
+    username: ${DB_USERNAME:sports}
+    password: ${DB_PASSWORD:sports}
+  sql:
+    init:
+      mode: always
+
+sports:
+  etl:
+    enabled: true
+    # Wikidata SPARQL endpoint: every item that is an instance of "type of sport" (Q31629), with its English name.
+    # If the request fails, the ETL loads src/main/resources/sports-snapshot.json, the same query's result.
+    source-url: https://query.wikidata.org/sparql
+    query: >-
+      SELECT ?name WHERE { ?sport wdt:P31 wd:Q31629 ; rdfs:label ?name . FILTER(LANG(?name) = "en") } ORDER BY ?name
+
+logging:
+  level:
+    # Reactor's log() operator in SportsSetup writes request(n) and onNext(...) signals under this category.
+    sports.etl: INFO

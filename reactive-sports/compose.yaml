@@ -1,0 +1,11 @@
+# PostgreSQL for the application: docker compose up -d
+# If 5432 is taken: POSTGRES_PORT=55432 docker compose up -d, then run with DB_URL=r2dbc:postgresql://localhost:55432/sports
+services:
+  postgres:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: sports
+      POSTGRES_USER: sports
+      POSTGRES_PASSWORD: sports
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
