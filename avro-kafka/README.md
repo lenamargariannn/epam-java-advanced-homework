@@ -3,7 +3,7 @@
 Module 2 homework, Avro part: a Kafka producer and a Kafka consumer that exchange Avro messages through a Confluent
 Schema Registry.
 
-Built with Java 25, kafka-clients 4.4.0, Confluent `kafka-avro-serializer` 8.4.1 and Avro 1.12.
+Needs Java 21 or newer. Built with kafka-clients 4.4.0, Confluent `kafka-avro-serializer` 8.4.1 and Avro 1.12.
 
 | Class | Role |
 |---|---|

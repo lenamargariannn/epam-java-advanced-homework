@@ -14,7 +14,7 @@ Module 2 homework, gRPC part: a gRPC server and two clients, one in Java and one
 The server answers `{"message": "Ping"}` with `{"message": "Pong"}`. Any other message fails with the gRPC status
 `INVALID_ARGUMENT`. The connection is plaintext HTTP/2 without TLS.
 
-Built with Java 25, grpc-java 1.85.1 and protobuf 3.25.9. The Python client uses grpcio 1.85.1.
+Needs Java 21 or newer. Built with grpc-java 1.85.1 and protobuf 3.25.9. The Python client uses grpcio 1.85.1.
 
 ## Build and test
 
@@ -56,10 +56,14 @@ call failed: Status{code=INVALID_ARGUMENT, description=expected message "Ping" b
 Needs Python 3.10 or newer. The first three commands create a virtual environment and generate `ping_pb2.py` and
 `ping_pb2_grpc.py` from `proto/ping.proto`. The generated files are not committed.
 
+`--clear` empties an existing `.venv` first, so a venv copied from another machine or folder is not reused.
+`python -m pip` installs into the same interpreter that runs `protoc` and the client. `.venv/bin/pip` can point to a
+different one.
+
 ```
 cd python-client
-python3 -m venv .venv
-.venv/bin/pip install -r requirements.txt
+python3 -m venv --clear .venv
+.venv/bin/python -m pip install -r requirements.txt
 .venv/bin/python -m grpc_tools.protoc -I ../proto --python_out=. --grpc_python_out=. ../proto/ping.proto
 
 .venv/bin/python client.py                        # sends Ping to localhost:8080
