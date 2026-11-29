@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Log out · security-app</title>
+    <link rel="stylesheet" th:href="@{/css/app.css}">
+</head>
+<body>
+<h1>Log out</h1>
+<p>Log out of <span th:text="${email}">user@example.com</span>?</p>
+<!-- POST with the CSRF token: a GET link to /logout would let any page log the user out. -->
+<form th:action="@{/logout}" method="post">
+    <button type="submit">Log out</button>
+</form>
+<p><a th:href="@{/}">Back</a></p>
+</body>
+</html>

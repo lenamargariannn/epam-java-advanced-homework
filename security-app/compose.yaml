@@ -1,0 +1,29 @@
+# Everything: docker compose up --build        (app on http://localhost:8080, demo users created)
+# Database only, app from the IDE or ./mvnw: docker compose up -d postgres
+services:
+  postgres:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: security
+      POSTGRES_USER: security
+      POSTGRES_PASSWORD: security
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U security -d security"]
+      interval: 2s
+      timeout: 3s
+      retries: 15
+
+  app:
+    build: .
+    environment:
+      DB_URL: jdbc:postgresql://postgres:5432/security
+      DB_USERNAME: security
+      DB_PASSWORD: security
+      SPRING_PROFILES_ACTIVE: demo
+    ports:
+      - "${APP_PORT:-8080}:8080"
+    depends_on:
+      postgres:
+        condition: service_healthy

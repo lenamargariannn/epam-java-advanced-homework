@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>security-app</title>
+    <link rel="stylesheet" th:href="@{/css/app.css}">
+</head>
+<body>
+<h1>Logged in as <span th:text="${email}">user@example.com</span></h1>
+<p>Permissions:
+    <span th:if="${permissions.isEmpty()}">none</span>
+    <code th:each="permission : ${permissions}" th:text="${permission}">VIEW_INFO</code>
+</p>
+<ul>
+    <li><a th:href="@{/info}">GET /info</a> needs VIEW_INFO</li>
+    <li><a th:href="@{/admin}">GET /admin</a> needs VIEW_ADMIN</li>
+    <li><a th:href="@{/admin/blocked-users}">GET /admin/blocked-users</a> needs VIEW_ADMIN</li>
+    <li><a th:href="@{/about}">GET /about</a> is open to everyone</li>
+</ul>
+<p><a th:href="@{/logout}">Log out</a></p>
+</body>
+</html>

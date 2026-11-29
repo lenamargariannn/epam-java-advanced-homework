@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Log in · security-app</title>
+    <link rel="stylesheet" th:href="@{/css/app.css}">
+</head>
+<body>
+<h1>Log in</h1>
+
+<p class="error" th:if="${badCredentials}">Wrong email or password.</p>
+<p class="error" th:if="${blockedUntil}">
+    Too many failed logins. This email is blocked until <span th:text="${blockedUntil}">12:05:00 UTC</span>.
+</p>
+<p class="info" th:if="${param.logout}">You have been logged out.</p>
+
+<form th:action="@{/login}" method="post">
+    <label for="email">Email</label>
+    <input id="email" name="email" type="email" autocomplete="username" required autofocus>
+    <label for="password">Password</label>
+    <input id="password" name="password" type="password" autocomplete="current-password" required>
+    <button type="submit">Log in</button>
+</form>
+
+<p><a th:href="@{/about}">About</a> is open without logging in.</p>
+</body>
+</html>

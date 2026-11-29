@@ -1,0 +1,12 @@
+# Demo users, created at startup only when the demo profile is active. The passwords are hashed before they are stored.
+app:
+  demo-users:
+    - email: info@example.com
+      password: info-pass-123
+      permissions: [VIEW_INFO]
+    - email: admin@example.com
+      password: admin-pass-123
+      permissions: [VIEW_ADMIN]
+    - email: both@example.com
+      password: both-pass-123
+      permissions: [VIEW_INFO, VIEW_ADMIN]
