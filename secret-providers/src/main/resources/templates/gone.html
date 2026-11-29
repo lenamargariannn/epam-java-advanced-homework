@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Secret providers</title>
+    <link rel="stylesheet" th:href="@{/css/app.css}">
+</head>
+<body>
+<h1>This link does not work</h1>
+<p>The secret was already opened, it expired, or the link is wrong.</p>
+<p><a th:href="@{/}">Share a secret</a></p>
+<form th:action="@{/logout}" method="post"><button type="submit">Log out</button></form>
+</body>
+</html>

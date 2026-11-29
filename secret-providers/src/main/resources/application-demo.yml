@@ -1,0 +1,13 @@
+# Demo users, created at startup only when the demo profile is active.
+# carol has no STANDARD permission, to show that she can neither create nor open secrets.
+app:
+  demo-users:
+    - email: alice@example.com
+      password: alice-pass-123
+      permissions: [STANDARD]
+    - email: bob@example.com
+      password: bob-pass-123
+      permissions: [STANDARD]
+    - email: carol@example.com
+      password: carol-pass-123
+      permissions: []

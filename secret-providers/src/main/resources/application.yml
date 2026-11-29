@@ -1,0 +1,24 @@
+spring:
+  application:
+    name: secret-providers
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/secrets}
+    username: ${DB_USERNAME:secrets}
+    password: ${DB_PASSWORD:secrets}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+  thymeleaf:
+    cache: false
+
+server:
+  port: ${PORT:8080}
+
+app:
+  secrets:
+    # 32 bytes, Base64. Required: the application does not start without it. Generate one with: openssl rand -base64 32
+    encryption-key: ${SECRET_ENCRYPTION_KEY:}
+    # A link that is never opened stops working after this time, and the secret is deleted.
+    time-to-live: 7d
+    max-length: 10000

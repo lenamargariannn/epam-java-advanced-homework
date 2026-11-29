@@ -1,0 +1,35 @@
+# Task 14: the application and its database in containers.
+#   export SECRET_ENCRYPTION_KEY="$(openssl rand -base64 32)"
+#   docker compose up --build        (http://localhost:8080, demo users created)
+# Keep the same key across restarts: secrets encrypted with another key cannot be read.
+services:
+  postgres:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: secrets
+      POSTGRES_USER: secrets
+      POSTGRES_PASSWORD: secrets
+    volumes:
+      - secrets-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U secrets -d secrets"]
+      interval: 2s
+      timeout: 3s
+      retries: 15
+
+  app:
+    build: .
+    environment:
+      DB_URL: jdbc:postgresql://postgres:5432/secrets
+      DB_USERNAME: secrets
+      DB_PASSWORD: secrets
+      SPRING_PROFILES_ACTIVE: demo
+      SECRET_ENCRYPTION_KEY: ${SECRET_ENCRYPTION_KEY:?Set SECRET_ENCRYPTION_KEY, for example with openssl rand -base64 32}
+    ports:
+      - "${APP_PORT:-8080}:8080"
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+volumes:
+  secrets-data:

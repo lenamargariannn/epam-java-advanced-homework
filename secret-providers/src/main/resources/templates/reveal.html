@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Secret providers</title>
+    <link rel="stylesheet" th:href="@{/css/app.css}">
+</head>
+<body>
+<h1>Someone shared a secret with you</h1>
+<p>It can be shown only once. After you reveal it, the link stops working.</p>
+<form th:action="@{/secrets/{token}(token=${token})}" method="post">
+    <button type="submit">Reveal the secret</button>
+</form>
+<form th:action="@{/logout}" method="post"><button type="submit">Log out</button></form>
+</body>
+</html>

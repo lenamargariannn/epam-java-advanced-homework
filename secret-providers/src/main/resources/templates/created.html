@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Secret providers</title>
+    <link rel="stylesheet" th:href="@{/css/app.css}">
+</head>
+<body>
+<h1>Link created</h1>
+<p>Send this link to the recipient. It works once, and expires in <span th:text="${expiresIn}">7 days</span> if nobody opens it.
+    It is not stored and cannot be shown again.</p>
+<p><input type="text" readonly style="width:100%" th:value="${link}" onclick="this.select()"></p>
+<p><a th:href="@{/}">Share another secret</a></p>
+<form th:action="@{/logout}" method="post"><button type="submit">Log out</button></form>
+</body>
+</html>
